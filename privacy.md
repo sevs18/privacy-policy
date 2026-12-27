@@ -19,7 +19,7 @@ Information collected through Facebook Login is used solely for authentication a
 
 3. Data Storage
 
-User information is stored securely and is not sold to third parties.
+User information is stored securely encrypted so that no one can see it and is not sold to third parties.
 
 4. Data Deletion
 
@@ -27,6 +27,4 @@ Users may delete their personal information from website itself anytime.
 
 5. Contact
 
-For privacy-related inquiries or data deletion requests, contact the application administrator at your designated email address.
-
-Important: Adjust this policy to match the data your app actually collects and stores. Meta requires accurate disclosure of data collection, processing, purposes, and deletion requests.
+For privacy-related inquiries or data deletion requests, you can contact Sev of additional information
