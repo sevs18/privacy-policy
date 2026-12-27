@@ -2,7 +2,7 @@ Privacy Policy
 
 Application: Sev & Susie Wedding Invitation
 
-Last Updated: December 26, 2026
+Last Updated: December 27, 2026
 
 1. Information Collected
 
